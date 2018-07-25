@@ -1,3 +1,6 @@
+# IMPORTANTE
+Al crear el proyecto con el CubeMX seleccionar la opción _Generate under root_. En caso contrario al exportar no se guardarán todos los archivos.
+
 ## Exportar
 1) Clic derecho sobre la carpeta del proyecto -> _Export..._
 2) _General_ -> _Archive File_
