@@ -12,6 +12,6 @@ Al crear el proyecto con el CubeMX seleccionar la opción _Generate under root_.
 
 ## Importar
 1) Clic derecho en el _Project Explorer_ -> _Import..._
-2) _Projects from Folder or Archive_
+2) _General_ -> _Projects from Folder or Archive_
 3) _Archive..._ y seleccionar el archivo .zip del proyecto
 4) Seleccionar únicamente el archivo que diga _TrueSTUDIO_ en la columna _Import as_
