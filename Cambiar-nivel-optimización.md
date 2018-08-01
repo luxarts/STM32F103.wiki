@@ -13,3 +13,5 @@ Niveles de optimización:
 - -O3: Optimización nivel 3, lo mismo que el nivel 2 pero con la optimización máxima manteniendo una relación velocidad/peso. Esta opción es la mas adecuada generalmente pero aumentando el tiempo de compilación.
 - -Os: Optimización de peso, adapta los algoritmos y variables para reducir al máximo el peso del programa sacrificando la velocidad de ejecución. 
 - -Ofast: Optimización de velocidad, adapta los algoritmos para reducir al maximo el tiempo de ejecución sacrificando el peso del programa.
+
+Cada vez que se cambian las opciones de compilación se debe recompilar el programa (_Project_ -> _Rebuild Project_).
