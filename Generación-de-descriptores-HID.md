@@ -2,8 +2,8 @@
 En resumen, el descriptor es lo que le indica al host qué dispositivo es el que se conectó, los datos que se enviarán y su órden.  
 La mejor manera de entender como crear un descriptor para un dispositivo es haciendo uno de ejemplo.  
 
-Antes de empezar se debe tener a mano el documento [Device Class Definition HID](http://www.usb.org/developers/hidpage/HID1_11.pdf) el cual nos proporcionará información muy útil acerca del protocolo HID y la [HID Usage Table](http://www.usb.org/developers/hidpage/Hut1_12v2.pdf) en la que se encuentran las USAGE_PAGE y los USAGE_ID para cada tipo de dispositivo.
-También se necesitará el software [HID Descriptor Tool](http://www.usb.org/developers/hidpage/dt2_4.zip) el cual nos brinda una manera rápida de configurar el descriptor sin tener que estar leyendo en la HID Usage Table los valores en hexadecimal, logrando así una mejor comprensión del código.  
+Antes de empezar se debe tener a mano el documento [Device Class Definition HID](https://usb.org/sites/default/files/documents/hid1_11.pdf) el cual nos proporcionará información muy útil acerca del protocolo HID y la [HID Usage Table](https://www.usb.org/sites/default/files/documents/hut1_12v2.pdf) en la que se encuentran las USAGE_PAGE y los USAGE_ID para cada tipo de dispositivo.
+También se necesitará el software [HID Descriptor Tool](https://usb.org/sites/default/files/documents/dt2_4.zip) el cual nos brinda una manera rápida de configurar el descriptor sin tener que estar leyendo en la HID Usage Table los valores en hexadecimal, logrando así una mejor comprensión del código.  
 
 Para el ejemplo haremos un dispositivo HID comportandose como un mouse. El mouse cuenta con 3 botones (clic izquierdo, clic central y clic derecho) junto a dos dimensiones las cuales son dadas por el movimiento en el eje X y en el eje Y. De esta manera nos queda la siguiente tabla:
 
